@@ -1,1 +1,3 @@
-welcome to the world of version control
+Welcome to git and gitup - welcome to the world of version control
+
+
